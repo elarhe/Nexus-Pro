@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Opcional: un fondo suave para ver que funciona */
+body {
+  @apply bg-gray-100;
+}
