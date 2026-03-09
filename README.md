@@ -1,4 +1,4 @@
-# 🚀 TaskFlow Pro - Gestión de Inventario
+# 🚀 NEXUS Pro - Gestión de Inventario
 
 Proyecto final desarrollado con **React + Vite** que implementa un sistema de gestión de recursos corporativos con roles de usuario y administrador.
 

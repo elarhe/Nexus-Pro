@@ -8,8 +8,8 @@ export default defineConfig({
     VitePWA({ 
       registerType: 'autoUpdate',
       manifest: {
-        name: 'TaskFlow Pro Management',
-        short_name: 'TaskFlow',
+        name: 'task Pro Management',
+        short_name: 'task',
         description: 'Sistema de gestión de inventario profesional',
         theme_color: '#2563eb',
         icons: [

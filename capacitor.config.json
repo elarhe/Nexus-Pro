@@ -1,5 +1,8 @@
 {
-  "appId": "com.taskflow.app",
-  "appName": "TaskFlow",
-  "webDir": "dist"
+  "appId": "com.nexuspro.app",
+  "appName": "NEXUS PRO",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
 }
